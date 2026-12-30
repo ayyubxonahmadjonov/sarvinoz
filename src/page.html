@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0a0210"><title>Sarvinoz ♥</title>
+<style>
+@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;src:url(data:font/woff2;base64,{{FRAUNCES}}) format("woff2")}
+@font-face{font-family:Manrope;font-weight:200 800;src:url(data:font/woff2;base64,{{MANROPE}}) format("woff2")}
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:#0a0210;color:#fff;font-family:Manrope,"Noto Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+#gl{position:fixed;inset:0;width:100%;height:100%;touch-action:none;opacity:0;transition:opacity 1.6s}.ready #gl{opacity:1}
+.t{position:fixed;left:0;right:0;text-align:center;pointer-events:none;padding:0 7vw;opacity:0}
+#cap{bottom:max(11vh,84px);font:italic 400 clamp(23px,3.4vmin + 10px,46px)/1.25 Fraunces,Georgia,serif;text-shadow:0 0 24px #0a0210,0 0 60px #0a0210;text-wrap:balance}
+#cap b{font-weight:600;color:#ff9dc0}#cap em{font-weight:600;font-size:1.35em;text-shadow:0 0 30px #ff3d7f,0 0 80px #ff3d7f}
+#lang{bottom:max(9vh,70px)}#lang .w{font-weight:700;font-size:clamp(32px,5vmin + 14px,74px);line-height:1.25;text-shadow:0 0 18px #ff3d7f,0 0 60px #ff2a6d,0 2px 12px #0a0210;white-space:nowrap}
+#lang.uz .w{color:#fff;font-family:Fraunces,serif;font-style:italic}#lang .n{margin-top:6px;font-size:16px;color:#ffc4d8}
+#cnt{top:calc(env(safe-area-inset-top) + 26px);font-weight:700;font-size:18px;font-variant-numeric:tabular-nums;color:#ffd9e6}
+#bar{position:fixed;left:0;bottom:0;height:2px;width:100%;background:#ff5c93;transform-origin:0 0;transform:scaleX(0)}.rec #bar{display:none}
+#gate{position:fixed;inset:0;border:0;background:none;color:inherit;font:inherit;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;cursor:pointer;opacity:0;transition:opacity 1.2s}
+.ready #gate{opacity:1}.on #gate{opacity:0;pointer-events:none}
+#gate p{font:italic 400 clamp(30px,5vmin + 14px,62px)/1.2 Fraunces,Georgia,serif;text-shadow:0 0 30px #0a0210,0 0 70px #0a0210;padding:0 8vw}
+#gate span{padding:15px 34px;border-radius:99px;background:#ff3d7f;font-weight:700;font-size:17px;box-shadow:0 0 50px #ff3d7f99;animation:p 1.336s ease-in-out infinite}
+#gate small{font-size:14px;color:#ffd0e0;text-shadow:0 0 12px #0a0210}
+#again,#hint{position:fixed;opacity:0;pointer-events:none;transition:opacity 1.2s}#again{right:18px;top:calc(env(safe-area-inset-top) + 18px);border:1px solid #ffffff44;background:#0a021088;color:#fff;font:600 14px Manrope,sans-serif;border-radius:99px;padding:11px 18px;cursor:pointer}
+#hint{left:0;right:0;bottom:26px;text-align:center;font-size:14px;color:#ffc4d8}.free #again{opacity:1;pointer-events:auto}.free #hint{opacity:.85}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}@keyframes p{50%{transform:scale(1.06)}}
+</style></head><body>
+<canvas id="gl"></canvas><div id="cnt" class="t"></div><div id="cap" class="t"></div>
+<div id="lang" class="t"><div class="w"></div><div class="n"></div></div><div id="bar"></div>
+<button id="again">Boshidan</button><div id="hint">Barmog‘ing bilan aylantir yoki ustiga bos</div>
+<button id="gate"><p>Sarvinoz,<br>senga bir gapim bor</p><span>Eshitaman</span><small>Ovozni yoqib qo‘y</small></button>
+<script>const LAND64="{{LAND}}",SONG64="{{SONG}}";
+{{LANGS}}
+{{MAIN}}</script></body></html>
